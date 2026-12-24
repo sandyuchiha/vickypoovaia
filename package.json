@@ -1,0 +1,13 @@
+{
+  "name": "vicky-poovai-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Exported Framer site (React runtime + compiled components) ready for Vercel or any Node host",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "set-domain": "node set-domain.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
